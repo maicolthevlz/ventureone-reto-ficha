@@ -1,0 +1,17 @@
+{
+  "name": "VentureOne Analytics | Estud-IA",
+  "dataColors": [
+    "#5F94FF",
+    "#22C5A2",
+    "#FFB85C",
+    "#AB8BEF",
+    "#FF7D90",
+    "#9BAACC"
+  ],
+  "background": "#0E1729",
+  "foreground": "#EAF1FF",
+  "tableAccent": "#5F94FF",
+  "good": "#22C5A2",
+  "neutral": "#FFB85C",
+  "bad": "#FF7D90"
+}
