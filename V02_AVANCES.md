@@ -34,3 +34,36 @@ python -m unittest equipo.test_pipeline_v02
 ~~~
 
 Si ya tienes esa rama en local, usa git switch feature/ventureone-v0.2-powerbi. Se conserva README.md original del reto sin cambios para trazabilidad.
+
+
+## Novedad: visor funcional para el pitch
+
+Se incorporó equipo/app_demo.py (biblioteca estándar de Python, sin Flask ni Streamlit).
+Lee las 11 fichas reales producidas por el motor, presenta medianas, comparables,
+equipamientos, información faltante y permite descargar el JSON por inmueble.
+Es un prototipo de consulta local: no recibe ni guarda archivos de clientes,
+no publica datos en internet y solo funciona en 127.0.0.1.
+
+~~~powershell
+python -m pip install -r requirements_equipo.txt
+python equipo/pipeline_v02.py
+python equipo/app_demo.py
+~~~
+
+Abrir http://127.0.0.1:8765 en el navegador y probar INM-04.
+La demo se detiene con Ctrl+C. Para seleccionar otro puerto:
+python equipo/app_demo.py --port 8766
+
+## Pruebas automáticas
+
+El archivo equipo/test_integracion_v02.py comprueba el número de fichas,
+el esquema y la trazabilidad básica, la coincidencia con los tres resultados manuales,
+las seis tablas CSV y que el visor escape texto no confiable.
+
+~~~powershell
+python -m unittest discover -s equipo -p "test_*.py" -v
+~~~
+
+El workflow .github/workflows/validar-ventureone.yml intenta ejecutar estas comprobaciones
+en GitHub Actions al subir cambios a la rama v0.2 y puede generar un artefacto descargable.
+La existencia del workflow no significa que ya haya pasado: revisa la pestaña Actions.
