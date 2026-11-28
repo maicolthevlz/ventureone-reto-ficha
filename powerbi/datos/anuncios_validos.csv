@@ -1,0 +1,64 @@
+﻿id_anuncio,origen,fuente,zona,municipio,barrio,estado,area_m2,precio,precio_m2
+fincaraiz:10710482,factibilidad_castellana.xlsx:SECTORIAL:2,fincaraiz,castellana_laureles,medellin,la castellana,remodelado,94,610000000,6489362
+fincaraiz:193287983,factibilidad_castellana.xlsx:SECTORIAL:3,fincaraiz,castellana_laureles,medellin,la castellana,remodelado,99,690000000,6969697
+fincaraiz:192780858,factibilidad_castellana.xlsx:SECTORIAL:4,fincaraiz,castellana_laureles,medellin,laureles,remodelado,92,497000000,5402174
+fincaraiz:192971383,factibilidad_castellana.xlsx:SECTORIAL:5,fincaraiz,castellana_laureles,medellin,la castellana,habitable,91,590000000,6483516
+fincaraiz:193663348,factibilidad_castellana.xlsx:SECTORIAL:6,fincaraiz,castellana_laureles,medellin,santa teresita,habitable,89,580000000,6516854
+fincaraiz:193632316,factibilidad_castellana.xlsx:SECTORIAL:7,fincaraiz,castellana_laureles,medellin,laureles,remodelado,90,550000000,6111111
+fincaraiz:192987663,factibilidad_castellana.xlsx:SECTORIAL:8,fincaraiz,castellana_laureles,medellin,laureles,remodelado,94,720000000,7659574
+fincaraiz:193440669,factibilidad_castellana.xlsx:SECTORIAL:9,fincaraiz,castellana_laureles,medellin,la castellana,remodelado,100,870000000,8700000
+fincaraiz:193331537,factibilidad_castellana.xlsx:SECTORIAL:13,fincaraiz,castellana_laureles,medellin,la castellana,habitable,90,580000000,6444444
+fincaraiz:193631554,factibilidad_castellana.xlsx:SECTORIAL:14,fincaraiz,castellana_laureles,medellin,laureles,habitable,100,890000000,8900000
+fincaraiz:193226367,factibilidad_castellana.xlsx:SECTORIAL:15,fincaraiz,castellana_laureles,medellin,la castellana,habitable,82,490000000,5975610
+fincaraiz:193329233,factibilidad_castellana.xlsx:SECTORIAL:16,fincaraiz,castellana_laureles,medellin,simon bolivar,habitable,82,450000000,5487805
+fincaraiz:191578699,factibilidad_castellana.xlsx:SECTORIAL:17,fincaraiz,castellana_laureles,medellin,la castellana,remodelado,90,820000000,9111111
+fincaraiz:193300909,factibilidad_proyecto2.xlsx:SECTORIAL:2,fincaraiz,ditaires_itagui,envigado,,remodelado,66,400000000,6060606
+fincaraiz:192204073,factibilidad_proyecto2.xlsx:SECTORIAL:3,fincaraiz,ditaires_itagui,itagui,ditaires,remodelado,60,430000000,7166667
+fincaraiz:192958554,factibilidad_proyecto2.xlsx:SECTORIAL:4,fincaraiz,ditaires_itagui,itagui,ditaires,por_remodelar,70,450000000,6428571
+fincaraiz:192959138,factibilidad_proyecto2.xlsx:SECTORIAL:5,fincaraiz,ditaires_itagui,itagui,ditaires,remodelado,73,490000000,6712329
+fincaraiz:192794591,factibilidad_proyecto2.xlsx:SECTORIAL:6,fincaraiz,ditaires_itagui,itagui,ditaires,remodelado,61,421000000,6901639
+fincaraiz:192043711,factibilidad_proyecto2.xlsx:SECTORIAL:8,fincaraiz,ditaires_itagui,itagui,ditaires,remodelado,67,460000000,6865672
+fincaraiz:192823873,factibilidad_proyecto2.xlsx:SECTORIAL:10,fincaraiz,ditaires_itagui,itagui,,remodelado,62,430000000,6935484
+fincaraiz:193205150,factibilidad_proyecto2.xlsx:SECTORIAL:11,fincaraiz,ditaires_itagui,itagui,ditaires,remodelado,62,475000000,7661290
+metrocuadrado:17017-M5712498,factibilidad_proyecto2.xlsx:SECTORIAL:12,metrocuadrado,ditaires_itagui,itagui,ditaires,por_remodelar,64,360000000,5625000
+metrocuadrado:18597-M6040904,factibilidad_proyecto2.xlsx:SECTORIAL:13,metrocuadrado,ditaires_itagui,itagui,ditaires,remodelado,61,451900000,7408197
+metrocuadrado:11326-M5606428,factibilidad_proyecto2.xlsx:SECTORIAL:14,metrocuadrado,ditaires_itagui,itagui,ditaires,remodelado,70,510000000,7285714
+metrocuadrado:20033-M6279200,factibilidad_proyecto2.xlsx:SECTORIAL:15,metrocuadrado,ditaires_itagui,itagui,ditaires,remodelado,68,480000000,7058824
+ciencuadras:3073540,factibilidad_proyecto2.xlsx:SECTORIAL:16,ciencuadras,ditaires_itagui,itagui,ditaires,por_remodelar,63,340000000,5396825
+fincaraiz:193341627,factibilidad_proyecto2.xlsx:SECTORIAL:19,fincaraiz,ditaires_itagui,itagui,ditaires,remodelado,123,770000000,6260163
+fincaraiz:193263982,factibilidad_proyecto2.xlsx:SECTORIAL:20,fincaraiz,ditaires_itagui,itagui,ditaires,por_remodelar,60,290000000,4833333
+fincaraiz:193139564,factibilidad_proyecto2.xlsx:SECTORIAL:21,fincaraiz,ditaires_itagui,itagui,ditaires,remodelado,101,910000000,9009901
+fincaraiz:192936476,factibilidad_proyecto2.xlsx:SECTORIAL:22,fincaraiz,ditaires_itagui,itagui,ditaires,por_remodelar,93,555000000,5967742
+,extension_poligono.xlsx:REMODELAR:6,aviso_calle,buenos_aires_el_salvador,medellin,,por_remodelar,48,320000000,6666667
+,extension_poligono.xlsx:REMODELAR:14,aviso_calle,buenos_aires_el_salvador,medellin,,por_remodelar,155,350000000,2258065
+,extension_poligono.xlsx:REMODELAR:35,aviso_calle,buenos_aires_el_salvador,medellin,,habitable,55,215000000,3909091
+,extension_poligono.xlsx:REMODELAR:72,otra,buenos_aires_el_salvador,medellin,,por_remodelar,121,275000000,2272727
+,extension_poligono.xlsx:REMODELAR:73,facebook,buenos_aires_el_salvador,medellin,El salvador,por_remodelar,89,200000000,2247191
+arrendamientos_santafe:V12835,extension_poligono.xlsx:REMODELAR:79,arrendamientos_santafe,buenos_aires_el_salvador,medellin,El Salvador,por_remodelar,43,290000000,6744186
+fincaraiz:192947650,extension_poligono.xlsx:REMODELAR:80,fincaraiz,buenos_aires_el_salvador,medellin,Bombona No1,por_remodelar,54,240000000,4444444
+,extension_poligono.xlsx:REMODELAR:81,facebook,buenos_aires_el_salvador,medellin,,por_remodelar,43,220000000,5116279
+fincaraiz:193042067,extension_poligono.xlsx:REMODELAR:82,fincaraiz,buenos_aires_el_salvador,medellin,Bombona No1,por_remodelar,67,320000000,4776119
+fincaraiz:192609616,extension_poligono.xlsx:REMODELAR:83,fincaraiz,buenos_aires_el_salvador,medellin,Bombona No1,por_remodelar,65,250000000,3846154
+fincaraiz:8146402,extension_poligono.xlsx:REMODELAR:84,fincaraiz,buenos_aires_el_salvador,medellin,Bombona No1,habitable,62,315000000,5080645
+,extension_poligono.xlsx:REMODELAR:85,facebook,buenos_aires_el_salvador,medellin,El salvador,habitable,64,250000000,3906250
+,extension_poligono.xlsx:REMODELAR:86,facebook,buenos_aires_el_salvador,medellin,El salvador,habitable,47,160000000,3404255
+,extension_poligono.xlsx:REMODELAR:87,facebook,buenos_aires_el_salvador,medellin,La milagrosa,habitable,48,225000000,4687500
+,extension_poligono.xlsx:REMODELAR:88,facebook,buenos_aires_el_salvador,medellin,El salvador,habitable,64,245000000,3828125
+,extension_poligono.xlsx:REMODELAR:89,facebook,buenos_aires_el_salvador,medellin,El salvador,habitable,80,350000000,4375000
+,extension_poligono.xlsx:REMODELAR:90,facebook,buenos_aires_el_salvador,medellin,El salvador,por_remodelar,86,265000000,3081395
+,extension_poligono.xlsx:REMODELAR:91,facebook,buenos_aires_el_salvador,medellin,El salvador,habitable,105,320000000,3047619
+,extension_poligono.xlsx:REMODELAR:92,facebook,buenos_aires_el_salvador,medellin,La milagrosa,habitable,37,180000000,4864865
+fincaraiz:191455596,extension_poligono.xlsx:Bombona:9,fincaraiz,buenos_aires_el_salvador,medellin,Bombona No1,habitable,82,320000000,3902439
+fincaraiz:193060833,extension_poligono.xlsx:Bombona:10,fincaraiz,buenos_aires_el_salvador,medellin,Bombona No1,habitable,65,420000000,6461538
+fincaraiz:191865763,extension_poligono.xlsx:Bombona:11,fincaraiz,buenos_aires_el_salvador,medellin,Bombona No1,por_remodelar,52,247000000,4750000
+fincaraiz:11002434,extension_poligono.xlsx:Bombona:12,fincaraiz,buenos_aires_el_salvador,medellin,Bombona No1,habitable,78,450000000,5769231
+fincaraiz:191455271,extension_poligono.xlsx:Bombona:13,fincaraiz,buenos_aires_el_salvador,medellin,Bombona No1,por_remodelar,70,365000000,5214286
+fincaraiz:191795362,extension_poligono.xlsx:Bombona:14,fincaraiz,buenos_aires_el_salvador,medellin,Bombona No1,por_remodelar,48.6,250000000,5144033
+fincaraiz:192171314,extension_poligono.xlsx:Bombona:15,fincaraiz,buenos_aires_el_salvador,medellin,Bombona No1,habitable,65,430000000,6615385
+fincaraiz:192983429,extension_poligono.xlsx:Bombona:16,fincaraiz,buenos_aires_el_salvador,medellin,Bombona No1,por_remodelar,60,280000000,4666667
+fincaraiz:191508829,extension_poligono.xlsx:Bombona:17,fincaraiz,buenos_aires_el_salvador,medellin,Bombona No1,por_remodelar,68,350000000,5147059
+fincaraiz:193000855,extension_poligono.xlsx:Bombona:18,fincaraiz,buenos_aires_el_salvador,medellin,Bombona No1,por_remodelar,60,260000000,4333333
+,extension_poligono.xlsx:El salvador:4,aviso_calle,buenos_aires_el_salvador,medellin,El Salvador,por_remodelar,100,580000000,5800000
+,extension_poligono.xlsx:El salvador:9,facebook,buenos_aires_el_salvador,medellin,El salvador,por_remodelar,50.34,220000000,4370282
+,extension_poligono.xlsx:El salvador:18,facebook,buenos_aires_el_salvador,medellin,El salvador,habitable,47,170000000,3617021
+arrendamientos_santafe:V10061,extension_poligono.xlsx:El salvador:20,arrendamientos_santafe,buenos_aires_el_salvador,medellin,,habitable,126,350000000,2777778
