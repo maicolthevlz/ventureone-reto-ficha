@@ -127,3 +127,24 @@ El archivo powerbi/prototipo_visual.html es una referencia visual autónoma para
 - config/parametros.yaml (reglas y radio de análisis)
 - validacion/calculo_manual.md y validacion/esperado.json (casos de control)
 - Documentación de Power BI Desktop: https://learn.microsoft.com/es-es/power-bi/developer/projects/projects-overview
+
+
+## Extra: aplicación local interactiva para el pitch
+
+Además de Power BI, el equipo tiene un **visor web funcional**, no una maqueta:
+equipo/app_demo.py lee directamente los JSON generados y muestra información por inmueble.
+
+~~~powershell
+python equipo/pipeline_v02.py
+python equipo/app_demo.py
+~~~
+
+Abre **http://127.0.0.1:8765** en el mismo computador.
+Escoge INM-04, observa su mediana, los 9 comparables y el transporte cercano,
+y pulsa «Descargar JSON» para demostrar el resultado reproducible.
+La aplicación usa el servidor HTTP incluido en Python, escucha solo en
+127.0.0.1 y no publica nada en Internet. Termínala con Ctrl+C.
+
+**Antes de exponer, verifica** que el código se ejecuta y que los tests y
+validaciones pasan. No afirmes que el visor o el dashboard son un servicio
+comercial alojado ni un .pbix terminado.
